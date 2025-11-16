@@ -1,0 +1,19 @@
+From: uidai-support@gov-in.co
+To: citizen@example.com
+Subject: Aadhaar Update Required – Action Needed by 16-Nov-2025
+
+Dear Aadhaar Holder,
+
+Your Aadhaar card (ending ****1234) requires mandatory biometric update as per UIDAI directive.
+
+Click below to complete update:
+
+https://aadhaar-update-gov.in/verify
+
+Failure to update by 16-Nov-2025 will result in deactivation of Aadhaar services (PAN linking, bank, mobile).
+
+UIDAI Helpline: 1947
+
+Thank you,
+Unique Identification Authority of India
+© Government of India 2025

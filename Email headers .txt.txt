@@ -1,0 +1,9 @@
+Delivered-To: citizen@example.com
+Received: from mail.update-server.in (mail.update-server.in [45.79.135.22])
+    by mx.google.com with ESMTP id 1a2b3c4d;
+    Sun, 16 Nov 2025 07:10:15 +0530
+From: "UIDAI Support" <uidai-support@gov-in.co>
+Reply-To: help@aadhaar-fake.in
+Message-ID: <update12345@update-server.in>
+Subject: Aadhaar Update Required – Action Needed by 16-Nov-2025
+Date: Sun, 16 Nov 2025 07:10:15 +0530
