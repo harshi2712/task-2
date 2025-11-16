@@ -39,9 +39,10 @@ Critical Red Flags:
 - No DKIM Signature → Email not signed
 
 Screenshots:
-- 'header_analysis_1.png'→ SPF failures
-- 'header_analysis_2.png' → Full header table
-- 'header_analysis_3.png' → SPF record details
+- 'header_analysis_1.png'-SPF failures
+- 'header_analysis_2.png' - Full header table
+- 'header_analysis_3.png' - SPF record details
+- 'header_analysis_4.png'- Dmarc record details
 
 
 
